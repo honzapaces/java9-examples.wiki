@@ -180,8 +180,12 @@ Ability
 * [JEP 275: Modular Java Application Packaging](http://openjdk.java.net/jeps/275)
 ** packaging tools for support java modules
 * [JEP 282: jlink: The Java Linker](http://openjdk.java.net/jeps/282)
+
+### JEP 193: Variable Handles
+
+[JEP 193: Variable Handles](http://openjdk.java.net/jeps/193)
+
 ### JEP 280: Indify String Concatenation
-#### One sentence summary
 Bytecode String concatenation adjustments to use InvokeDynamics
 * [Original JEP link](http://openjdk.java.net/jeps/280)
 
