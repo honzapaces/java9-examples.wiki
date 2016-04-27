@@ -192,6 +192,9 @@ Ability
 * [Tracked issue](https://bugs.openjdk.java.net/browse/JDK-8042950)
 
 ### JEP 193: Variable Handles
+
+Define a standard means to invoke the equivalents of java.util.concurrent.atomic and sun.misc.Unsafe operations upon object fields and array elements.
+
 * [JEP 193: Variable Handles](http://openjdk.java.net/jeps/193)
 
 
