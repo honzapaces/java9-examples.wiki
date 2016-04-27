@@ -187,12 +187,23 @@ Ability
 
 ### JEP 110: HTTP/2 Client
 #### Add code when implemented
-*[HTTP/2 spec](https://http2.github.io/)
-*[JEP 110: HTTP/2 Client](http://openjdk.java.net/jeps/110)
-*[Tracked issue](https://bugs.openjdk.java.net/browse/JDK-8042950)
+* [HTTP/2 spec](https://http2.github.io/)
+* [JEP 110: HTTP/2 Client](http://openjdk.java.net/jeps/110)
+* [Tracked issue](https://bugs.openjdk.java.net/browse/JDK-8042950)
 
 ### JEP 193: Variable Handles
 * [JEP 193: Variable Handles](http://openjdk.java.net/jeps/193)
+
+
+### JEP 199
+
+Wrapper around **javac** aimed at large project with long compile time.
+* Utilize more cores - parallel compilation
+* Incremental compiles - recompile only what is necessary
+* 
+
+* [JEP 199: Smart Java Compilation, Phase Two](http://openjdk.java.net/jeps/199)
+
 
 ### JEP 280: Indify String Concatenation
 Bytecode String concatenation adjustments to use InvokeDynamics
