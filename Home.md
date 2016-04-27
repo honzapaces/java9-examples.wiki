@@ -168,6 +168,8 @@ Ability
 
 ## Java Modularity (Project Jigsaw)
 
+[Project Jigsaw page]()
+
 ###Resources
 * [Current state of Module system - design overview](http://openjdk.java.net/projects/jigsaw/spec/sotms/)
 * [JDK Modularization](http://openjdk.java.net/projects/jigsaw/doc/jdk-modularization.html)
@@ -197,7 +199,7 @@ Bytecode String concatenation adjustments to use InvokeDynamics
 * [Original JEP link](http://openjdk.java.net/jeps/280)
 
 ### JEP 248: Make G1 the Default Garbage Collector
-Change default garbage collection algorhitm, effectively changing the heap structure.
+Change default garbage collection algorithm, effectively changing the heap structure.
 [JEP 248: Make G1 the Default Garbage Collector](http://openjdk.java.net/jeps/248)
 
 ### JEP 214: Remove GC Combinations Deprecated in JDK 8
