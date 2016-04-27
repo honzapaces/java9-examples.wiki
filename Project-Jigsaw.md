@@ -18,7 +18,7 @@ module xyz.honzpaces.module{
 ## Resources
 * [Current state of Module system - design overview](http://openjdk.java.net/projects/jigsaw/spec/sotms/)
 * [JDK Modularization](http://openjdk.java.net/projects/jigsaw/doc/jdk-modularization.html)
-* [https://github.com/AdoptOpenJDK/jdk9-jigsaw](https://github.com/AdoptOpenJDK/jdk9-jigsaw)
+* [https://github.com/AdoptOpenJDK/jdk9-jigsaw](https://github.com/AdoptOpenJDK/jdk9-jigsaw) & [http://openjdk.java.net/projects/jigsaw/quick-start](http://openjdk.java.net/projects/jigsaw/quick-start)
 
 ## Related JEPs
 * [JEP 200: The Modular JDK](http://openjdk.java.net/jeps/200)
