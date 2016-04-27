@@ -181,6 +181,11 @@ Ability
 ** packaging tools for support java modules
 * [JEP 282: jlink: The Java Linker](http://openjdk.java.net/jeps/282)
 
+### JEP 110: HTTP/2 Client
+## Add code when implemented
+*[JEP 110: HTTP/2 Client](http://openjdk.java.net/jeps/110)
+*[Tracked issue](https://bugs.openjdk.java.net/browse/JDK-8042950)
+
 ### JEP 193: Variable Handles
 
 [JEP 193: Variable Handles](http://openjdk.java.net/jeps/193)
