@@ -1,6 +1,19 @@
 # Project Jigsaw
 Modules to solve class path problems AKA jar hell and monolithic JDK problems.
 
+Simple module declaration
+```
+module xyz.honzpaces.module{}
+```
+
+Requires
+```
+module xyz.honzpaces.module{
+   requires java.sql
+   exports xyz.honzapaces.api
+}
+```
+
 
 ## Resources
 * [Current state of Module system - design overview](http://openjdk.java.net/projects/jigsaw/spec/sotms/)
