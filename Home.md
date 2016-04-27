@@ -64,13 +64,19 @@
 
 **JSR** Java Specification request
 * [List of all JSRs](https://www.jcp.org/en/jsr/all)
-##The beyond
+
+## The beyond
 Following features didn't make the Java 9 cut and are probably planned for Java 10 or later
+
 * [Lightweight JSON API](http://openjdk.java.net/jeps/198)
 * [JSR 354 - Money and Currency API](http://javamoney.java.net)
+
 ## When?
-[Java 9 release countdown](http://www.java9countdown.xyz/)
+
+* [Java 9 release countdown](http://www.java9countdown.xyz/)
+
 ## What?
+
 * [List of JEPs targeted to JDK 9](http://openjdk.java.net/projects/jdk9/)
 * [JDK 9 Outreach](https://wiki.openjdk.java.net/display/Adoption/JDK+9+Outreach)
 * [Current Java 9 JavaDoc](http://download.java.net/jdk9/docs/api/index.html)
@@ -160,7 +166,7 @@ Ability
 
 ### Resources
 
-### Java Modularity (Project Jigsaw)
+## Java Modularity (Project Jigsaw)
 
 ###Resources
 * [https://github.com/AdoptOpenJDK/jdk9-jigsaw](https://github.com/AdoptOpenJDK/jdk9-jigsaw)
