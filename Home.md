@@ -182,13 +182,13 @@ Ability
 * [JEP 282: jlink: The Java Linker](http://openjdk.java.net/jeps/282)
 
 ### JEP 110: HTTP/2 Client
-## Add code when implemented
+#### Add code when implemented
+*[HTTP/2 spec](https://http2.github.io/)
 *[JEP 110: HTTP/2 Client](http://openjdk.java.net/jeps/110)
 *[Tracked issue](https://bugs.openjdk.java.net/browse/JDK-8042950)
 
 ### JEP 193: Variable Handles
-
-[JEP 193: Variable Handles](http://openjdk.java.net/jeps/193)
+* [JEP 193: Variable Handles](http://openjdk.java.net/jeps/193)
 
 ### JEP 280: Indify String Concatenation
 Bytecode String concatenation adjustments to use InvokeDynamics
